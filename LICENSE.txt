@@ -1,0 +1,25 @@
+UNIFLY SHOP MANAGEMENT — PROPRIETARY SOFTWARE LICENSE
+Copyright (c) 2026 Unifly AI Company. All Rights Reserved.
+
+Licensor: Unifly AI Company
+Website: https://gowtham190208.github.io/unifly-website/
+Support Email: gowthamilaiyaraja@gmail.com
+Phone: +91 96261 84423
+
+1. OWNERSHIP
+Unifly Shop Management (including Android APK/AAB packages, Windows Setup installer, UI/UX assets, and documentation) is proprietary commercial software owned by Unifly AI Company.
+
+2. LICENSE GRANT
+Subject to compliance with this License and any active subscription plan, Unifly AI Company grants you a limited, non-exclusive, non-transferable, revocable license to install and use Unifly Shop Management for retail shop billing, inventory management, restaurant/hotel operations, and customer shop-pickup ordering.
+
+3. RESTRICTIONS
+You may NOT:
+  (a) Resell, redistribute, sublicense, or rebrand the software packages without written permission from Unifly AI Company;
+  (b) Bypass authentication, subscription entitlements, Razorpay payment verification, or admin approval workflows;
+  (c) Reverse engineer, decompile, or scrape backend services except to the extent expressly permitted by applicable law.
+
+4. THIRD-PARTY OPEN-SOURCE SOFTWARE
+Third-party open-source dependencies included in this application remain governed by their respective licenses. See NOTICE.txt at https://gowtham190208.github.io/unifly-website/NOTICE.txt.
+
+5. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. UNIFLY AI COMPANY SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES ARISING FROM USE OF THIS SOFTWARE.

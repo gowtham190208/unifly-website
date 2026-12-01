@@ -1,0 +1,24 @@
+UNIFLY SHOP MANAGEMENT — LEGAL & THIRD-PARTY OPEN-SOURCE NOTICES
+Copyright (c) 2026 Unifly AI Company. All Rights Reserved.
+Website: https://gowtham190208.github.io/unifly-website/
+Privacy Policy: https://gowtham190208.github.io/unifly-website/privacy-policy.html
+Terms & EULA: https://gowtham190208.github.io/unifly-website/terms-and-license.html
+Contact: gowthamilaiyaraja@gmail.com | +91 96261 84423
+
+DISTRIBUTION & OFFICIAL CHANNELS
+- Official Website: https://gowtham190208.github.io/unifly-website/
+- Official Android & Windows Releases: https://github.com/gowtham190208/unifly-website/releases/tag/v1.2.0
+
+THIRD-PARTY OPEN-SOURCE ATTRIBUTIONS
+This application builds upon open-source packages licensed by their respective authors under BSD-3-Clause, MIT, and Apache-2.0 licenses, including:
+- Flutter & Dart SDK (BSD-3-Clause License)
+- provider, http, shared_preferences, shared_preferences_android, path_provider, url_launcher (BSD-3-Clause)
+- intl, crypto, vector_math (BSD-3-Clause)
+- file_picker, flutter_svg, flutter_tts, flutter_secure_storage, geolocator, mobile_scanner (MIT / BSD-3-Clause)
+- google_fonts (Apache-2.0 License)
+- AndroidX Core & Jetpack Libraries (Apache-2.0 License)
+- FastAPI, Starlette, Pydantic, SQLAlchemy, Uvicorn (MIT Licenses, backend API)
+
+THIRD-PARTY SERVICE NOTICES
+- Razorpay Payment Gateway: Processes seller subscription payments and HMAC verification.
+- Google Gemini API: Optional server-side inventory analytics summaries for sellers.
