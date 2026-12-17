@@ -2021,3 +2021,41 @@ h1, h2, h3, h4, h5, h6 {
 
 
 
+
+/* Mobile word-wrap & horizontal overflow protection */
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+h1, h2, h3, h4, p, a, span, li, td, th, .btn {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+@media (max-width: 768px) {
+  .container,
+  .download-split-wrapper,
+  .download-card,
+  .features-grid,
+  .hero-content,
+  .section-header {
+    max-width: 100% !important;
+    width: 100% !important;
+    box-sizing: border-box;
+  }
+
+  .btn,
+  .btn-lg {
+    white-space: normal !important;
+    text-align: center;
+    height: auto !important;
+    line-height: 1.35;
+    max-width: 100%;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+}
